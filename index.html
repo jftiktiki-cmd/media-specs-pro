@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Media Specs Cheat Sheet - Complete specifications for 17+ social media platforms, streaming services, and content distribution networks.">
+    <meta name="keywords" content="social media specs, video specs, platform requirements, Instagram, TikTok, YouTube, LinkedIn">
+    <meta name="author" content="Media Specs Pro">
+    <meta name="theme-color" content="#0f172a">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mediaspecs.pro/">
+    <meta property="og:title" content="Media Specs Pro - Platform Specifications Database">
+    <meta property="og:description" content="Complete, up-to-date specifications for all major social media and streaming platforms.">
+    <meta property="og:image" content="https://mediaspecs.pro/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mediaspecs.pro/">
+    <meta property="twitter:title" content="Media Specs Pro">
+    <meta property="twitter:description" content="Complete specifications for 17+ platforms">
+    <meta property="twitter:image" content="https://mediaspecs.pro/twitter-image.jpg">
+    
+    <title>Media Specs Pro - Complete Platform Specifications Cheat Sheet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <span class="logo-icon">📊</span>
+                <span class="logo-text">Media Specs Pro</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#specs" class="nav-link">Specifications</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#cases" class="nav-link">Case Studies</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Media Specifications Database</h1>
+            <p class="hero-subtitle">Complete, up-to-date specifications for 17+ social media platforms, streaming services, and content distribution networks</p>
+            <div class="hero-search">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search platforms..." 
+                    class="search-input"
+                    aria-label="Search platforms"
+                >
+                <button class="search-btn" aria-label="Search">🔍</button>
+            </div>
+            <div class="hero-features">
+                <span class="feature-badge">✓ Always Updated</span>
+                <span class="feature-badge">✓ Copy-Ready Specs</span>
+                <span class="feature-badge">✓ Filterable Data</span>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </header>
+
+    <!-- Specifications Database Section -->
+    <section id="specs" class="specs-section">
+        <div class="section-header">
+            <h2>Platform Specifications</h2>
+            <p class="section-subtitle">Instantly access the exact specifications you need for each platform</p>
+        </div>
+
+        <div class="filters-bar">
+            <div class="filter-group">
+                <label for="categoryFilter">Category:</label>
+                <select id="categoryFilter" class="filter-select" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                    <option value="social">Social Media</option>
+                    <option value="video">Video Streaming</option>
+                    <option value="professional">Professional</option>
+                </select>
+            </div>
+            <button class="reset-btn" id="resetBtn">Reset Filters</button>
+        </div>
+
+        <div class="specs-grid" id="specsGrid">
+            <!-- Cards will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <h2>Our Services</h2>
+            <p class="section-subtitle">Everything you need to master platform specifications</p>
+        </div>
+
+        <div class="services-grid">
+            <article class="service-card glass-effect">
+                <div class="service-icon">📱</div>
+                <h3>Real-time Updates</h3>
+                <p>Stay ahead with automatic updates whenever platform specifications change. Never miss critical updates again.</p>
+            </article>
+
+            <article class="service-card glass-effect">
+                <div class="service-icon">🔍</div>
+                <h3>Smart Search</h3>
+                <p>Advanced filtering and search capabilities to find exactly what you need in seconds, not minutes.</p>
+            </article>
+
+            <article class="service-card glass-effect">
+                <div class="service-icon">📋</div>
+                <h3>One-Click Copy</h3>
+                <p>Copy specifications directly to your clipboard with a single click. Perfect for content creators and developers.</p>
+            </article>
+
+            <article class="service-card glass-effect">
+                <div class="service-icon">📊</div>
+                <h3>Comparison Tools</h3>
+                <p>Compare specifications across platforms side-by-side to optimize your content strategy.</p>
+            </article>
+
+            <article class="service-card glass-effect">
+                <div class="service-icon">🎓</div>
+                <h3>Learning Resources</h3>
+                <p>Comprehensive guides and tutorials on how to optimize your content for each platform.</p>
+            </article>
+
+            <article class="service-card glass-effect">
+                <div class="service-icon">📈</div>
+                <h3>Analytics Integration</h3>
+                <p>Track your content performance and see which specs deliver the best engagement rates.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="section-header">
+            <h2>Flexible Pricing Plans</h2>
+            <p class="section-subtitle">Choose the perfect plan for your needs</p>
+        </div>
+
+        <div class="pricing-grid">
+            <article class="pricing-card">
+                <h3 class="plan-name">Starter</h3>
+                <div class="plan-price">
+                    <span class="currency">$</span>
+                    <span class="amount">0</span>
+                    <span class="period">/month</span>
+                </div>
+                <p class="plan-description">Perfect for getting started</p>
+                <ul class="plan-features">
+                    <li>✓ Access to all 17+ platforms</li>
+                    <li>✓ Basic search functionality</li>
+                    <li>✓ Copy to clipboard</li>
+                    <li>✗ Real-time updates</li>
+                    <li>✗ Priority support</li>
+                </ul>
+                <button class="plan-btn">Get Started</button>
+            </article>
+
+            <article class="pricing-card featured">
+                <div class="featured-badge">MOST POPULAR</div>
+                <h3 class="plan-name">Professional</h3>
+                <div class="plan-price">
+                    <span class="currency">$</span>
+                    <span class="amount">29</span>
+                    <span class="period">/month</span>
+                </div>
+                <p class="plan-description">For content creators & teams</p>
+                <ul class="plan-features">
+                    <li>✓ All Starter features</li>
+                    <li>✓ Real-time platform updates</li>
+                    <li>✓ Advanced filtering tools</li>
+                    <li>✓ Comparison tools</li>
+                    <li>✓ Email support</li>
+                </ul>
+                <button class="plan-btn primary">Start Free Trial</button>
+            </article>
+
+            <article class="pricing-card">
+                <h3 class="plan-name">Enterprise</h3>
+                <div class="plan-price">
+                    <span class="currency">$</span>
+                    <span class="amount">99</span>
+                    <span class="period">/month</span>
+                </div>
+                <p class="plan-description">For agencies & large teams</p>
+                <ul class="plan-features">
+                    <li>✓ All Professional features</li>
+                    <li>✓ Team collaboration tools</li>
+                    <li>✓ API access</li>
+                    <li>✓ Custom integrations</li>
+                    <li>✓ 24/7 priority support</li>
+                </ul>
+                <button class="plan-btn">Contact Sales</button>
+            </article>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="cases" class="cases-section">
+        <div class="section-header">
+            <h2>Success Stories</h2>
+            <p class="section-subtitle">See how creators and agencies use Media Specs Pro</p>
+        </div>
+
+        <div class="cases-grid">
+            <article class="case-card">
+                <div class="case-header">
+                    <div class="case-avatar">🎬</div>
+                    <div class="case-meta">
+                        <h4>Creative Studios Inc.</h4>
+                        <p class="case-role">Video Production Agency</p>
+                    </div>
+                </div>
+                <p class="case-quote">Using Media Specs Pro, we reduced video preparation time by 60% and improved content engagement across all platforms.</p>
+                <div class="case-stats">
+                    <span class="stat">
+                        <strong>60%</strong> faster
+                    </span>
+                    <span class="stat-divider">•</span>
+                    <span class="stat">
+                        <strong>8</strong> platforms
+                    </span>
+                </div>
+            </article>
+
+            <article class="case-card">
+                <div class="case-header">
+                    <div class="case-avatar">👨‍💻</div>
+                    <div class="case-meta">
+                        <h4>Alex Chen</h4>
+                        <p class="case-role">Content Creator & Streamer</p>
+                    </div>
+                </div>
+                <p class="case-quote">Finally, one place to find all the specs I need. The copy-to-clipboard feature alone saves me hours every week.</p>
+                <div class="case-stats">
+                    <span class="stat">
+                        <strong>5+</strong> hours saved
+                    </span>
+                    <span class="stat-divider">•</span>
+                    <span class="stat">
+                        <strong>12</strong> platforms
+                    </span>
+                </div>
+            </article>
+
+            <article class="case-card">
+                <div class="case-header">
+                    <div class="case-avatar">🏢</div>
+                    <div class="case-meta">
+                        <h4>Digital Marketing Agency</h4>
+                        <p class="case-role">Full-Service Digital Agency</p>
+                    </div>
+                </div>
+                <p class="case-quote">The API integration and team collaboration features have transformed how our team works together on content strategy.</p>
+                <div class="case-stats">
+                    <span class="stat">
+                        <strong>25</strong> team members
+                    </span>
+                    <span class="stat-divider">•</span>
+                    <span class="stat">
+                        <strong>15</strong> platforms
+                    </span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Media Specs Pro</h3>
+                <p>The ultimate resource for social media and platform specifications.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="GitHub">🐙</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#specs">Specifications</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#cases">Case Studies</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">API Docs</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section newsletter">
+                <h4>Stay Updated</h4>
+                <p>Get notified about platform spec changes</p>
+                <div class="newsletter-form">
+                    <input 
+                        type="email" 
+                        placeholder="your@email.com" 
+                        class="newsletter-input"
+                        aria-label="Email for newsletter"
+                    >
+                    <button class="newsletter-btn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Media Specs Pro. All rights reserved. | Built with 💜 for creators</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
